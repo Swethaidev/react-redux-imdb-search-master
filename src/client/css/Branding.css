@@ -1,0 +1,57 @@
+.branding-bg-dark-cyan { background: #141414 !important; }       /* black */
+.branding-bg-dark-cyan-darken { background: #000000 !important; }
+.branding-bg-light-sea-green { background: #b81d24 !important; } /* red accent */
+.branding-bg-pale-violet-red { background: #e50914 !important; } /* Netflix red */
+.branding-bg-white { background: #ffffff !important; }
+
+.branding-text-dark-cyan { color: #e50914 !important; }
+.branding-text-light-sea-green { color: #b81d24 !important; }
+.branding-text-pale-violet-red { color: #ff4040 !important; }
+.branding-text-white { color: #ffffff !important; }
+.branding-text-black { color: #000000 !important; }
+
+
+
+.title {
+  font-size: 18pt;
+  font-weight: 400; /* Normal */
+}
+
+.heading {
+  font-size: 16pt;
+  font-weight: 550; /* Semibold */
+}
+
+.subheading {
+  font-size: 11pt;
+  font-weight: 600; /* Normal */
+}
+
+.annotation {
+  font-size: 9pt;
+  padding-right: 10px;
+  color: #BBBBBB;
+  font-weight: 100; /* Normal */
+}
+
+.annotation-bold {
+  font-size: 9pt;
+  color: #FFFFFF;
+  font-weight: 600; /* Normal */
+}
+
+.body {
+  font-size: 13pt;
+  font-weight: 400; /* Normal */
+}
+
+.label {
+  padding-left: 0;
+  font-size: 18pt;
+  font-weight: lighter; /* Semibold */
+}
+
+.button {
+  font-size: 14pt;
+  font-weight: 550; /* Semibold */
+}
